@@ -1,0 +1,50 @@
+Donald:
+  2:
+    Ap: 5
+    Character: Donald
+    Defense: 4
+    Exp: 86
+    Level: 2
+    Magic: 6
+    Padding: 0
+    ShieldAbility: 415
+    StaffAbility: 415
+    Strength: 1
+    SwordAbility: 415
+  3:
+    Ap: 5
+    Character: Donald
+    Defense: 6
+    Exp: 148
+    Level: 3
+    Magic: 6
+    Padding: 0
+    ShieldAbility: 416
+    StaffAbility: 416
+    Strength: 2
+    SwordAbility: 416
+Goofy:
+  2:
+    Ap: 4
+    Character: Goofy
+    Defense: 4
+    Exp: 86
+    Level: 2
+    Magic: 0
+    Padding: 0
+    ShieldAbility: 415
+    StaffAbility: 415
+    Strength: 5
+    SwordAbility: 415
+  3:
+    Ap: 4
+    Character: Goofy
+    Defense: 4
+    Exp: 146
+    Level: 3
+    Magic: 0
+    Padding: 0
+    ShieldAbility: 416
+    StaffAbility: 416
+    Strength: 6
+    SwordAbility: 416
